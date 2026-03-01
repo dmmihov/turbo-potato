@@ -1,0 +1,10 @@
+[project]
+name = "agent-comparisons"
+version = "0.1.0"
+description = "Benchmark framework comparing agentic architectures at increasing complexity"
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+    "pydantic-ai[openai]",
+    "pydantic-graph",
+]
